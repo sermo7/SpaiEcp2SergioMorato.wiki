@@ -11,7 +11,7 @@ En la actualidad, cliente ha pedido mejorar el **[proyecto ECP2](https://github.
 Debido a **petición de cliente**, se requiere mejorar dichas clases. Para ello se generarán, partiendo de **DEVELOP** las ramas "feature" que correspondan, cuya nomenclatura será "**Feature#XX**", siendo _XX_ la mejora correspondiente. En ellas, se incluirá el **método** a mejorar en la clase así como su **test** correspondiente. A continuación se muestran las clases a modificar:
 
 * **Point**: Cliente quiere poder modificar las coordenadas y además tener la posibilidad de añadir una tercera coordenada. Es por ello necesario la generación de dos nuevos métodos:
-   1. Un método llamado _`modifyPoint(int x, int y)`_ en el cual sea posible **modificar** las coordenadas actuales. Por ejemplo, si el punto actual es (2,3) y se pasan los valores (3,2), el punto pasa a ser (3,2). Dicho método corresponde a _**Feature#01**_ junto a su correspondiente test.
+   1. Un método llamado _`modifyPoint(int x, int y)`_ en el cual sea posible **modificar** las coordenadas actuales. Por ejemplo, si el punto actual es _(2,3)_ y se pasan los valores _(3,2)_, el punto pasa a ser _(3,2)_. Dicho método corresponde a _**Feature#01**_ junto a su correspondiente test.
    2. Un método llamado _`thirdPoint(int x, int y, int z)`_ en el cual sea posible **introducir tres coordenadas**. Dicho método corresponde a _**Feature#02**_ junto a su correspondiente test.
 
 * **User**: Cliente necesita tener la posibilidad de mostrar el nombre en mayúsculas y también la posibilidad de poder mostrar el nombre de manera completa, incluyendo los apellidos. Es por ello necesario la generación de estos dos nuevos métodos:
