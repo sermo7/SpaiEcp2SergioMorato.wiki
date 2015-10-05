@@ -9,7 +9,7 @@ En la actualidad, cliente ha pedido mejorar el **[proyecto ECP2](https://github.
 *  **Fraction**: la cual maneja fracciones matemáticas
 
 Debido a **petición de cliente**, se requiere mejorar dichas clases. Para ello se generarán, partiendo de **DEVELOP** las ramas "feature" que correspondan, cuya nomenclatura será "**Feature#XX**", siendo _XX_ la mejora correspondiente. En ellas, se incluirá el **método** a mejorar en la clase así como su **test** correspondiente.
-Una vez **creada y superados los tests**, dicha rama _Feature#XX_ se fusionará con la rama _develop_
+Una vez **creada y superados los tests**, dicha rama _Feature#XX_ se fusionará con la rama _develop_.
  A continuación se muestran las clases a modificar:
 
 * **Point**: Cliente quiere poder modificar las coordenadas y además tener la posibilidad de añadir una tercera coordenada. Es por ello necesario la generación de dos nuevos métodos:
