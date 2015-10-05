@@ -1,0 +1,3 @@
+* **User**: Cliente necesita tener la posibilidad de mostrar el nombre en mayúsculas y también la posibilidad de poder mostrar el nombre de manera completa, incluyendo los apellidos. Es por ello necesario la generación de estos dos nuevos métodos:
+   1. _`upperName()`_ el cual devuelva el nombre del usuario en **mayúsculas**. Es decir, si el nombre del usuario es _Sergio_, que devuelva _SERGIO_. Dicho método corresponde a _**Feature#03**_ junto a su correspondiente test.
+   2. _`completeName()`_ el cual devuelva el **nombre completo** del usuario. Es decir, si el usuario tiene como nombre _Sergio_ y como nombre de familia _Morato_, que devuelva _Sergio Morato_. Dicho método corresponde a _**Feature#04**_ junto a su correspondiente test.
