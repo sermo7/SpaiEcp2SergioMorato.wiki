@@ -1,0 +1,3 @@
+* **DecimalColection**: Cliente necesita tener la posibilidad de conocer el menor de la colección de números y también de saber la media de dicha colección. Es por tanto necesaria la creación de los métodos:
+   1. _`less()`_ el cual **devuelva el menor número** de una colección. Dicho método corresponde a _**Feature#05**_ junto a su correspondiente test.
+   2. _`media()`_ el cual **devuelva la media** de una colección. Dicho método corresponde a _**Feature#06**_ junto a su correspondiente test.
