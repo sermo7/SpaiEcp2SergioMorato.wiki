@@ -26,3 +26,10 @@ Debido a **petición de cliente**, se requiere mejorar dichas clases. Para ello 
    1. _`isProper(Fraction fraction)`_ el cual **devuelva si la fracción es propia o no** en forma de booleano. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto. Dicho método corresponde a _**Feature#07**_ junto a su correspondiente test.
    2. _`sum(Fraction fraction)`_ el cual **devuelva la suma de la fracción actual más la pasada por parámetro**. Dicho método corresponde a _**Feature#08**_ junto a su correspondiente test.
    3. _`mult(Fraction fraction)`_ el cual **devuelva el valor que resulte al multiplicar la fracción actual más la pasada por parámetro**. Dicho método corresponde a _**Feature#09**_ junto a su correspondiente test.
+
+***
+##TICKETS
+Los tickets asignados los podéis encontrar [aquí](https://github.com/sermo7/SpaiEcp2SergioMorato/issues)
+***
+##CONTACTO
+Para cualquier duda sobre el proyecto, me abrís un ticket. Venga vamos a conseguir satisfacer a cliente chicos :)
