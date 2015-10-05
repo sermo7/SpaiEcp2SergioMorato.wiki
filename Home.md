@@ -19,7 +19,7 @@ Debido a **petición de cliente**, se requiere mejorar dichas clases. Para ello 
    2. _`completeName()`_ el cual devuelva el **nombre completo** del usuario. Es decir, si el usuario tiene como nombre _Sergio_ y como nombre de familia _Morato_, que devuelva _Sergio Morato_. Dicho método corresponde a _**Feature#04**_ junto a su correspondiente test.
 
 * **DecimalColection**: Cliente necesita tener la posibilidad de conocer el menor de la colección de números y también de saber la media de dicha colección. Es por tanto necesaria la creación de los métodos:
-   1. _`less()`_ el cual **devuelva el menor número** de ella. Dicho método corresponde a _**Feature#05**_ junto a su correspondiente test.
+   1. _`less()`_ el cual **devuelva el menor número** de una colección. Dicho método corresponde a _**Feature#05**_ junto a su correspondiente test.
    2. _`media()`_ el cual **devuelva la media** de una colección. Dicho método corresponde a _**Feature#06**_ junto a su correspondiente test.
 
 * **Fraction**: Cliente necesita conocer dentro de esta clase si una fracción es propia y sumar o multiplicar dos fracciones. Para ello esnecesario añadir los siguientes métodos a la clase:
