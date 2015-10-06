@@ -1,4 +1,5 @@
-* **Fraction**: Cliente necesita conocer dentro de esta clase si una fracción es propia y sumar o multiplicar dos fracciones. Para ello esnecesario añadir los siguientes métodos a la clase:
-   1. _`isProper(Fraction fraction)`_ el cual **devuelva si la fracción es propia o no** en forma de booleano. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto. Dicho método corresponde a _**Feature#07**_ junto a su correspondiente test.
-   2. _`sum(Fraction fraction)`_ el cual **devuelva la suma de la fracción actual más la pasada por parámetro**. Dicho método corresponde a _**Feature#08**_ junto a su correspondiente test.
-   3. _`mult(Fraction fraction)`_ el cual **devuelva el valor que resulte al multiplicar la fracción actual más la pasada por parámetro**. Dicho método corresponde a _**Feature#09**_ junto a su correspondiente test.
+* _**Feature#07**_: Generar un método llamado _`isProper(Fraction fraction)`_ el cual **devuelva si la fracción es propia o no** en forma de booleano. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto. Habrá que generar su correspondiente test.
+
+* _**Feature#08**_: Generar un método llamado _`sum(Fraction fraction)`_ el cual **devuelva la suma de la fracción actual más la pasada por parámetro**. Habrá que generar su correspondiente test.
+
+* _**Feature#09**_: Generar un método llamado _`mult(Fraction fraction)`_ el cual **devuelva el valor que resulte al multiplicar la fracción actual más la pasada por parámetro**. Habrá que generar su correspondiente test.
