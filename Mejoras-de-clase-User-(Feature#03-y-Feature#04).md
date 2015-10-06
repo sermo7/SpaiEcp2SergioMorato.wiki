@@ -1,3 +1,3 @@
 * _**Feature#03**_: Generar un método llamado _`upperName()`_ el cual devuelva el nombre del usuario en **mayúsculas**. Es decir, si el nombre del usuario es _Sergio_, que devuelva _SERGIO_. Habrá que generar su correspondiente test.
 
-* _**Feature#04**_: Generar un método llamado **nombre completo** del usuario. Es decir, si el usuario tiene como nombre _Sergio_ y como nombre de familia _Morato_, que devuelva _Sergio Morato_. Habrá que generar su correspondiente test.
+* _**Feature#04**_: Generar un método llamado _`completeName()`_ el cual devuelva el **nombre completo** del usuario. Es decir, si el usuario tiene como nombre _Sergio_ y como nombre de familia _Morato_, que devuelva _Sergio Morato_. Habrá que generar su correspondiente test.
